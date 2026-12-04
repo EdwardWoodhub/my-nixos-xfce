@@ -21,7 +21,7 @@ permissions:
   packages: write # 允许向 GitHub Container Registry (GHCR) 推送镜像
 
 env:
-  NIX_CHANNEL: nixos-26.05
+  NIX_CHANNEL: nixos-26.11
 
 jobs:
   build-and-sync:
