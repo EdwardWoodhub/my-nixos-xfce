@@ -4,7 +4,11 @@
 
 [![bluebuild build badge](https://github.com/blue-build/template/actions/workflows/build.yml/badge.svg)](https://github.com/blue-build/template/actions/workflows/build.yml)
 
-转而使用 bootc
+转而使用 nix-build + *.nix
+
+## 如何修改构建版本？
+
+只需修改 build.yml 中的 NIX_CHANNEL（例如改为 nixos-26.11 或 nixos-unstable）。
 
 # 基座
 
